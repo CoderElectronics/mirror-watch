@@ -1,0 +1,13 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "303C-C4115-30-04") (type "KiCad") (uri "${KIPRJMOD}/footprints/303C_C4115_30_04/303C-C4115-30-04.kicad_sym") (options "") (descr ""))
+	(lib (name "5034801000") (type "KiCad") (uri "${KIPRJMOD}/footprints/5034801000/5034801000.kicad_sym") (options "") (descr ""))
+	(lib (name "NPM1100-QDAB-R7") (type "KiCad") (uri "${KIPRJMOD}/footprints/NPM1100-QDAB-R7/NPM1100-QDAB-R7.kicad_sym") (options "") (descr ""))
+	(lib (name "2026-04-25_23-08-49") (type "KiCad") (uri "${KIPRJMOD}/footprints/NINA-B402-00B/2026-04-25_23-08-49.kicad_sym") (options "") (descr ""))
+	(lib (name "2026-04-29_22-01-34") (type "KiCad") (uri "${KIPRJMOD}/footprints/NTZD3155CT1G/2026-04-29_22-01-34.kicad_sym") (options "") (descr ""))
+	(lib (name "LSM6DSO32TR") (type "KiCad") (uri "${KIPRJMOD}/footprints/LSM6DSO32TR/LSM6DSO32TR.kicad_sym") (options "") (descr ""))
+	(lib (name "EVQ-P7A01P") (type "KiCad") (uri "${KIPRJMOD}/footprints/EVQ-P7A01P/EVQ-P7A01P.kicad_sym") (options "") (descr ""))
+	(lib (name "sharp_lcd") (type "KiCad") (uri "${KIPRJMOD}/footprints/sharp_lcd.kicad_sym") (options "") (descr ""))
+	(lib (name "RV-4162-C7-32.768KHZ-20PPM-TA-QC") (type "KiCad") (uri "${KIPRJMOD}/footprints/RV-4162-C7-32.768KHZ-20PPM-TA-QC/RV-4162-C7-32.768KHZ-20PPM-TA-QC.kicad_sym") (options "") (descr ""))
+	(lib (name "DRV2605LDGSR") (type "KiCad") (uri "${KIPRJMOD}/footprints/DRV2605LDGSR/DRV2605LDGSR.kicad_sym") (options "") (descr ""))
+)
