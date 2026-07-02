@@ -10,4 +10,6 @@
 	(lib (name "sharp_lcd") (type "KiCad") (uri "${KIPRJMOD}/footprints/sharp_lcd.kicad_sym") (options "") (descr ""))
 	(lib (name "RV-4162-C7-32.768KHZ-20PPM-TA-QC") (type "KiCad") (uri "${KIPRJMOD}/footprints/RV-4162-C7-32.768KHZ-20PPM-TA-QC/RV-4162-C7-32.768KHZ-20PPM-TA-QC.kicad_sym") (options "") (descr ""))
 	(lib (name "DRV2605LDGSR") (type "KiCad") (uri "${KIPRJMOD}/footprints/DRV2605LDGSR/DRV2605LDGSR.kicad_sym") (options "") (descr ""))
+	(lib (name "MX25R6435FZAIH0") (type "KiCad") (uri "${KIPRJMOD}/footprints/MX25R6435FZAIH0/MX25R6435FZAIH0.kicad_sym") (options "") (descr ""))
+	(lib (name "RV-3028-C7") (type "KiCad") (uri "${KIPRJMOD}/footprints/RV-3028-C7/RV-3028-C7.kicad_sym") (options "") (descr ""))
 )

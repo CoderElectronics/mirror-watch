@@ -9,6 +9,7 @@
 	(lib (name "LSM6DSO32TR") (type "KiCad") (uri "${KIPRJMOD}/footprints/LSM6DSO32TR") (options "") (descr ""))
 	(lib (name "EVQ-P7A01P") (type "KiCad") (uri "${KIPRJMOD}/footprints/EVQ-P7A01P") (options "") (descr ""))
 	(lib (name "sharp_lcd") (type "KiCad") (uri "${KIPRJMOD}/footprints/sharp_lcd.pretty") (options "") (descr ""))
-	(lib (name "RV-4162-C7-32.768KHZ-20PPM-TA-QC") (type "KiCad") (uri "${KIPRJMOD}/footprints/RV-4162-C7-32.768KHZ-20PPM-TA-QC") (options "") (descr ""))
 	(lib (name "DRV2605LDGSR") (type "KiCad") (uri "${KIPRJMOD}/footprints/DRV2605LDGSR") (options "") (descr ""))
+	(lib (name "MX25R6435FZAIH0") (type "KiCad") (uri "${KIPRJMOD}/footprints/MX25R6435FZAIH0") (options "") (descr ""))
+	(lib (name "RV-3028-C7") (type "KiCad") (uri "${KIPRJMOD}/footprints/RV-3028-C7") (options "") (descr ""))
 )

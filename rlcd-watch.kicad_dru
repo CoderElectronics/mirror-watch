@@ -1,0 +1,8 @@
+(version 1)
+(rule Minimum_annular_width_1
+	(constraint annular_width (min 0.1mm))
+)
+(rule Via_style_1
+	(constraint via_diameter (min 0.4mm) (max 1mm))
+	(constraint hole_size (min 0.25mm) (max 1mm))
+)

@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "RV-3028-C7") (type "KiCad") (uri "/Users/AriStehney/Desktop/Coding-Projects/PCBs/rlcd-watch/footprints/RV-3028-C7") (options "") (descr ""))
+)
