@@ -12,4 +12,6 @@
 	(lib (name "DRV2605LDGSR") (type "KiCad") (uri "${KIPRJMOD}/footprints/DRV2605LDGSR/DRV2605LDGSR.kicad_sym") (options "") (descr ""))
 	(lib (name "MX25R6435FZAIH0") (type "KiCad") (uri "${KIPRJMOD}/footprints/MX25R6435FZAIH0/MX25R6435FZAIH0.kicad_sym") (options "") (descr ""))
 	(lib (name "RV-3028-C7") (type "KiCad") (uri "${KIPRJMOD}/footprints/RV-3028-C7/RV-3028-C7.kicad_sym") (options "") (descr ""))
+	(lib (name "BMP581") (type "KiCad") (uri "${KIPRJMOD}/footprints/BMP581/BMP581.kicad_sym") (options "") (descr ""))
+	(lib (name "MAX17048G_T10") (type "KiCad") (uri "${KIPRJMOD}/footprints/MAX17048G_T10/MAX17048G_T10.kicad_sym") (options "") (descr ""))
 )

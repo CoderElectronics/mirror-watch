@@ -11,8 +11,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U"
-			(at 33.02 10.16 0)
+		(property "Reference" "U2"
+			(at 9.652 7.112 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22,7 +22,7 @@
 			)
 		)
 		(property "Value" "ANNA-B402-00B"
-			(at 33.02 7.62 0)
+			(at 48.514 6.858 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ANNA-B402_UBL"
+		(property "Footprint" "nina:ANNA-B402_UBL"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -99,54 +99,6 @@
 			)
 		)
 		(symbol "ANNA-B402-00B_0_1"
-			(polyline
-				(pts
-					(xy 7.62 5.08) (xy 7.62 -73.66)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 7.62 -73.66) (xy 58.42 -73.66)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 58.42 5.08) (xy 7.62 5.08)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
-			(polyline
-				(pts
-					(xy 58.42 -73.66) (xy 58.42 5.08)
-				)
-				(stroke
-					(width 0.127)
-					(type default)
-				)
-				(fill
-					(type none)
-				)
-			)
 			(pin unspecified line
 				(at 0 0 0)
 				(length 7.62)
@@ -1153,6 +1105,19 @@
 							(size 1.27 1.27)
 						)
 					)
+				)
+			)
+		)
+		(symbol "ANNA-B402-00B_1_1"
+			(rectangle
+				(start 7.62 3.81)
+				(end 58.42 -72.39)
+				(stroke
+					(width 0)
+					(type solid)
+				)
+				(fill
+					(type background)
 				)
 			)
 		)
