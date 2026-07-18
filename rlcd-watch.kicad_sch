@@ -7930,6 +7930,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 60.96) (xy 72.39 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00f57ec1-c2c0-41b2-99e0-f5955934695a")
+	)
+	(wire
+		(pts
 			(xy 392.43 171.45) (xy 396.24 171.45)
 		)
 		(stroke
@@ -9327,16 +9337,6 @@
 			(type default)
 		)
 		(uuid "b3a699d0-5a0b-4331-bc8d-7a6060f62a5a")
-	)
-	(wire
-		(pts
-			(xy 69.85 68.58) (xy 72.39 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4d39410-2596-4720-9234-72613c8231d4")
 	)
 	(wire
 		(pts
@@ -11006,6 +11006,30 @@
 			)
 		)
 	)
+	(global_label "RTC_INT"
+		(shape input)
+		(at 69.85 60.96 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "74aa6913-161c-40fe-861f-1d814237b66b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 59.4867 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "USB_DP"
 		(shape input)
 		(at 242.57 273.05 180)
@@ -11771,30 +11795,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "RTC_INT"
-		(shape input)
-		(at 69.85 68.58 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "cb2005c6-4e06-4e68-8182-cf41d97c7a2c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.4867 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -15882,6 +15882,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Pin")
+		(at 67.31 68.58 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "52454c0e-51d0-4b28-8e60-1acf147d3af5")
+		(property "Reference" "J18"
+			(at 66.548 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SWO"
+			(at 62.484 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "footprints:solder pad small"
+			(at 67.31 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 67.31 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cc84dbaf-4a32-46d1-af84-fdbcf2ec399b")
+		)
+		(instances
+			(project "rlcd-watch"
+				(path "/328de952-21f6-4ace-9a3e-1cad8bd25153"
+					(reference "J18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "BMP581:BMP581")
 		(at 158.75 151.13 0)
 		(unit 1)
@@ -18788,7 +18866,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "VG0415001W-240H"
+		(property "Value" "VG0825001U"
 			(at 26.67 278.638 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20951,84 +21029,6 @@
 			(project "rlcd-watch"
 				(path "/328de952-21f6-4ace-9a3e-1cad8bd25153"
 					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 205.74 231.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d62a7ad8-4f08-44c1-9ff5-655656b6bbba")
-		(property "Reference" "#PWR037"
-			(at 205.74 237.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 207.772 234.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 205.74 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 205.74 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 205.74 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "744fd1b4-ea68-4f12-8c2e-7977fec16c6d")
-		)
-		(instances
-			(project "rlcd-watch"
-				(path "/328de952-21f6-4ace-9a3e-1cad8bd25153"
-					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -23258,87 +23258,6 @@
 			(project "rlcd-watch"
 				(path "/328de952-21f6-4ace-9a3e-1cad8bd25153"
 					(reference "U6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 205.74 227.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fda9d1d0-a771-42a0-ab19-665a6c1375c7")
-		(property "Reference" "C27"
-			(at 209.804 230.886 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1u"
-			(at 209.804 228.854 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 206.7052 231.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 205.74 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 205.74 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d01c8b00-8233-4155-9fca-6775e2a70937")
-		)
-		(pin "1"
-			(uuid "2302f0df-a753-4558-acec-ab3c09201969")
-		)
-		(instances
-			(project "rlcd-watch"
-				(path "/328de952-21f6-4ace-9a3e-1cad8bd25153"
-					(reference "C27")
 					(unit 1)
 				)
 			)
