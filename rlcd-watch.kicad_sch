@@ -21056,7 +21056,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10uf"
+		(property "Value" "10u"
 			(at 78.486 124.714 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21628,6 +21628,17 @@
 		)
 		(property "Description" "Inductor, small symbol"
 			(at 87.63 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C16195795"
+			(at 87.63 128.27 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
