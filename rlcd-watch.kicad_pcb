@@ -3561,6 +3561,14 @@
 		(path "/6ae7c60e-95ff-4f6a-82a3-bf2d1f87c059")
 		(sheetname "/")
 		(sheetfile "rlcd-watch.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "7" "2" "3" "12" "5" "9" "19" "20" "6" "11" "14" "4" "24" "13"
+					"18" "17" "16" "15" "1" "22" "21" "8" "10" "25" "23"
+				)
+			)
+		)
 		(solder_mask_margin 0.1)
 		(attr smd allow_soldermask_bridges)
 		(duplicate_pad_numbers_are_jumpers no)
