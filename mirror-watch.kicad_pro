@@ -259,7 +259,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "r1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -507,7 +507,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "rlcd-watch.kicad_pro",
+    "filename": "mirror-watch.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -662,8 +662,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "rlcd-watch.kicad_sch",
-        "name": "rlcd-watch",
+        "filename": "mirror-watch.kicad_sch",
+        "name": "mirror-watch",
         "uuid": "328de952-21f6-4ace-9a3e-1cad8bd25153"
       }
     ],
@@ -673,7 +673,7 @@
   "sheets": [
     [
       "328de952-21f6-4ace-9a3e-1cad8bd25153",
-      "rlcd-watch"
+      "mirror-watch"
     ]
   ],
   "text_variables": {},
