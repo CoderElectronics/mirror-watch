@@ -11,6 +11,15 @@ My quirky and modern scratch-designed Reflective LCD smartwatch. Designed as a h
   <img src=".images/layout.png" width="17.2%" alt="">
 </p>
 
+# Other repos
+This repo has all the hardware design files, including case CAD and PCBA sources, but for the rest of the project check all my other related repos out:
+
+[Renode Hardware CI simulation of this board](https://github.com/CoderElectronics/mirror-watch-renode)<br>
+[mirror-OS Firmware](https://github.com/CoderElectronics/mirror-os)<br>
+[mirror-OS Desktop Companion](https://github.com/CoderElectronics/mirror-companion)<br>
+[mirror-OS App Template](https://github.com/CoderElectronics/tick-app-template)<br>
+[mirror-OS App Engine FFI](https://github.com/CoderElectronics/tick-headers)
+
 ## Repo layout
 
 | Path | Contents |
